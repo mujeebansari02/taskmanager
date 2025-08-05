@@ -170,6 +170,52 @@ This project is licensed under the MIT License.
 
 Mujeeb Ansari
 
+## Deployment
+
+### Deploying to Vercel
+
+#### Backend Deployment
+1. Install Vercel CLI:
+   ```bash
+   npm install -g vercel
+   ```
+
+2. Navigate to the backend directory:
+   ```bash
+   cd backend
+   ```
+
+3. Deploy the backend:
+   ```bash
+   vercel
+   ```
+
+4. Set up environment variables in Vercel dashboard:
+   - `MONGODB_URI`: Your MongoDB connection string
+   - `JWT_SECRET`: Your JWT secret key
+
+#### Frontend Deployment
+1. Navigate to the frontend directory:
+   ```bash
+   cd frontend
+   ```
+
+2. Create a `.env` file with your backend URL:
+   ```
+   REACT_APP_API_URL=https://your-backend-url.vercel.app
+   ```
+
+3. Deploy the frontend:
+   ```bash
+   vercel
+   ```
+
+### Alternative: Deploy via GitHub
+1. Push your code to GitHub
+2. Connect your repository to Vercel
+3. Configure environment variables in Vercel dashboard
+4. Deploy automatically on every push
+
 ## Support
 
 If you have any questions or need support, please open an issue in the repository. 

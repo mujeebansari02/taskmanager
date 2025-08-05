@@ -1,4 +1,13 @@
 {
+  "name": "task-management-backend",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "build": "echo 'No build step required'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "dependencies": {
     "bcrypt": "^5.1.1",
     "body-parser": "^1.20.2",
@@ -6,19 +15,18 @@
     "dotenv": "^16.4.5",
     "express": "^4.19.2",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.3.5",
+    "mongoose": "^8.3.5"
+  },
+  "devDependencies": {
     "nodemon": "^3.1.0"
   },
-  "name": "task-managment",
-  "version": "1.0.0",
-  "main": "app.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "keywords": [
-    "task-managment"
+    "task-management",
+    "mern",
+    "express",
+    "mongodb"
   ],
-  "author": "Gos Hurarah",
+  "author": "Mujeeb Ansari",
   "license": "ISC",
-  "description": ""
+  "description": "Backend API for Task Management System"
 }
